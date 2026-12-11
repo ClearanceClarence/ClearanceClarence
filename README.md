@@ -23,7 +23,7 @@ A disk space visualizer for Windows in the style of SpaceMonger, written in C# w
 - Signed release builds
 - MIT licensed
 
-Repository: https://github.com/ClearanceClarence/SpaceSharp
+Repository: [https://github.com/ClearanceClarence/SpaceSharp](https://github.com/SpaceSharpApp/SpaceSharp)
 
 ### Modern XAMPP Control Panel
 A replacement for the stock XAMPP Control Panel, built with Avalonia 12 on .NET. It keeps the layout people already know and modernizes everything around it.
