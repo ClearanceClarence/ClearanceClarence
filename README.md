@@ -107,10 +107,6 @@ A searchable reference site for every WP_Query parameter, with a playground for 
 
 Repository: https://github.com/ClearanceClarence-Software/wp-query-cheat-sheet
 
-### Core contributions
-- [PR #16184](https://github.com/WordPress/wordpress-develop/pull/16184) for Trac #36887, making database upgrades fail gracefully
-- [Trac #66771](https://core.trac.wordpress.org/ticket/66771), a proposal and patch for a changed-files summary on the plugin and theme upload-replace screen
-
 ---
 
 ## npm Packages (TypeScript)
