@@ -4,7 +4,7 @@ PHP · JavaScript/TypeScript · C#/.NET · MySQL/MariaDB · WordPress · Desktop
 
 I'm a full-stack developer based in Norway with more than nine years of professional experience. Most of that time was spent in agency settings, building client-facing solutions, integrations, dashboards, SSO flows, and custom WordPress plugins, plus a few years as a freelance web developer before that.
 
-Outside of client work, I build complete systems from the ground up: a disk space visualizer, a database administration tool, a CMS, a local web stack, WordPress developer plugins, and npm libraries. I do it to understand fundamentals, performance tradeoffs, and architectural decisions firsthand, and because I like shipping tools that other people actually use.
+Outside of client work, I build complete systems from the ground up: a disk space visualizer, a database administration tool, a CMS, WordPress developer plugins, and npm libraries. I do it to understand fundamentals, performance tradeoffs, and architectural decisions firsthand, and because I like shipping tools that other people actually use.
 
 I publish software as **CC Software** ([ClearanceClarence-Software](https://github.com/ClearanceClarence-Software)). In game modding I'm known as ClearanceClarence, with 114+ published mods and around 9.4 million unique downloads on [Nexus Mods](https://www.nexusmods.com/profile/ClearanceClarence).
 
@@ -23,7 +23,7 @@ A disk space visualizer for Windows in the style of SpaceMonger, written in C# w
 - Signed release builds
 - MIT licensed
 
-Repository: [https://github.com/ClearanceClarence/SpaceSharp](https://github.com/SpaceSharpApp/SpaceSharp)
+Repository: https://github.com/SpaceSharpApp/SpaceSharp
 
 ### Modern XAMPP Control Panel
 A replacement for the stock XAMPP Control Panel, built with Avalonia 12 on .NET. It keeps the layout people already know and modernizes everything around it.
@@ -36,16 +36,6 @@ A replacement for the stock XAMPP Control Panel, built with Avalonia 12 on .NET.
 - Shares its .editorconfig ruleset and coding standards with SpaceSharp
 
 Repository: https://github.com/ClearanceClarence-Software/Modern-XAMPP-Control-Panel
-
-### AMPLE (in development)
-My own local web stack for Windows: Apache, MariaDB, PHP, Ledger, Environment. The goal is a setup that is much simpler than XAMPP and better suited to working on several projects at once.
-
-- Multiple PHP and MariaDB versions installed and managed side by side
-- Per-project PHP version with its own php.ini, or the global one
-- Ships with Ledger as the database tool, with phpMyAdmin available as a switchable alternative
-- Components downloaded on first run, with an offline bundle as an option
-
-Repository: https://github.com/ClearanceClarence-Software/AMPLE
 
 ---
 
@@ -100,6 +90,8 @@ Repository: https://github.com/ClearanceClarence/kindle-weather-norway
 ### Routemark
 A REST API explorer that lives inside wp-admin. It lists the routes registered on a site and lets developers build and send requests without leaving WordPress. Available in the WordPress.org plugin directory, with Routemark Pro sold as a separate add-on through Freemius.
 
+Repository: https://github.com/ClearanceClarence-Software/Routemark
+
 ### Patchmark
 Adds a review step to the "plugin already installed" upload screen. Before replacing an installed plugin with an uploaded zip, you can see what actually changed between the two versions. Available in the WordPress.org plugin directory.
 
@@ -108,8 +100,16 @@ Repository: https://github.com/ClearanceClarence-Software/Patchmark
 ### Unified Blocklist
 A ground-up rebuild of an older plugin of mine that keeps comment and form keyword blocklists in sync across sites.
 
+Repository: https://github.com/ClearanceClarence-Software/Unified-Blocklist
+
 ### WP_Query Cheat Sheet
 A searchable reference site for every WP_Query parameter, with a playground for testing queries. Written from scratch and inspired by luetkemj's wp-query-ref. GPL v2.0.
+
+Repository: https://github.com/ClearanceClarence-Software/wp-query-cheat-sheet
+
+### Core contributions
+- [PR #16184](https://github.com/WordPress/wordpress-develop/pull/16184) for Trac #36887, making database upgrades fail gracefully
+- [Trac #66771](https://core.trac.wordpress.org/ticket/66771), a proposal and patch for a changed-files summary on the plugin and theme upload-replace screen
 
 ---
 
